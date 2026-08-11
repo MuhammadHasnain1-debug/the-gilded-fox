@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Gilded Fox — An After-Dark Cocktail Parlour</title>
+<meta name="description" content="The Gilded Fox — a 1920s speakeasy cocktail parlour in Soho. Craft cocktails behind an unmarked door. Est. 1926.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  document.documentElement.className = "js";
+  window.__revealFallback = setTimeout(function () {
+    var els = document.querySelectorAll(".reveal");
+    for (var i = 0; i < els.length; i++) els[i].classList.add("in");
+  }, 2500);
+</script>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="#home" class="brand" aria-label="The Gilded Fox home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">The Gilded Fox</span>
+    </a>
+    <nav class="nav-links" id="menu">
+      <a href="#parlour">The Parlour</a>
+      <a href="#cocktails">Cocktails</a>
+      <a href="#room">The Room</a>
+      <a href="#reservations">Reservations</a>
+      <a href="#reservations" class="btn gold sm">Reserve</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-sun" aria-hidden="true"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap hero-inner reveal">
+
+    <svg class="emblem" viewBox="0 0 120 120" role="img" aria-label="The Gilded Fox emblem">
+      <defs>
+        <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#F6E5AE"/>
+          <stop offset="0.4" stop-color="#DCBD6E"/>
+          <stop offset="0.6" stop-color="#C8A24C"/>
+          <stop offset="1" stop-color="#9C7A30"/>
+        </linearGradient>
+      </defs>
+      <circle cx="60" cy="60" r="57" fill="none" stroke="url(#gold)" stroke-width="1.1"/>
+      <circle cx="60" cy="60" r="51" fill="none" stroke="url(#gold)" stroke-width="0.5" opacity="0.55"/>
+      <path d="M34 22 L48 46 L60 50 L72 46 L86 22 L78 52 L84 68 L72 86 L60 98 L48 86 L36 68 L42 52 Z" fill="url(#gold)"/>
+      <path d="M41 30 L49 46 L44 47 Z" fill="#0E0B08"/>
+      <path d="M79 30 L71 46 L76 47 Z" fill="#0E0B08"/>
+      <path d="M45 59 L54 62 L47 65 Z" fill="#0E0B08"/>
+      <path d="M75 59 L66 62 L73 65 Z" fill="#0E0B08"/>
+      <path d="M60 84 L55 77 L65 77 Z" fill="#0E0B08"/>
+    </svg>
+
+    <p class="eyebrow">An After-Dark Cocktail Parlour · Soho</p>
+    <h1 class="hero-title">The Gilded Fox</h1>
+    <p class="hero-sub">Craft cocktails behind an unmarked door.<br>Knock twice — and ask for the fox.</p>
+    <div class="hero-cta">
+      <a href="#reservations" class="btn gold">Reserve a Table</a>
+      <a href="#cocktails" class="btn line">View the List</a>
+    </div>
+    <p class="est">Established MCMXXVI</p>
+  </div>
+  <a href="#parlour" class="scroll-cue" aria-label="Scroll down">▾</a>
+</section>
+
+<!-- ===== PARLOUR / INTRO ===== -->
+<section class="section parlour" id="parlour">
+  <div class="wrap narrow center reveal">
+    <p class="kicker">The Parlour</p>
+    <h2 class="section-title">Down a quiet lane, a warmer world.</h2>
+    <div class="rule" aria-hidden="true"><span class="ln"></span><span class="dia"></span><span class="ln flip"></span></div>
+    <p class="lede">
+      Since 1926 we have poured for those who know where to look. Velvet booths, low
+      candlelight, and a bartender who remembers your name. No sign hangs above our door —
+      only the promise of something poured with intent.
+    </p>
+    <p class="whisper">Tonight's password is spoken, never written.</p>
+  </div>
+</section>
+
+<!-- ===== COCKTAILS ===== -->
+<section class="section cocktails" id="cocktails">
+  <div class="wrap reveal">
+    <div class="center">
+      <p class="kicker">The List</p>
+      <h2 class="section-title">Signature Cocktails</h2>
+      <div class="rule" aria-hidden="true"><span class="ln"></span><span class="dia"></span><span class="ln flip"></span></div>
+    </div>
+
+    <div class="menu-panel">
+      <div class="menu-grid">
+        <div class="entry">
+          <div class="entry-top"><span class="name">Vesper Noir</span><span class="dots"></span><span class="price">£17</span></div>
+          <p class="desc">Gin, vodka, blackberry, Lillet Blanc, a whisper of absinthe.</p>
+        </div>
+        <div class="entry">
+          <div class="entry-top"><span class="name">Gilded Sour</span><span class="dots"></span><span class="price">£15</span></div>
+          <p class="desc">Bourbon, lemon, demerara, silk of egg white, edible gold.</p>
+        </div>
+        <div class="entry">
+          <div class="entry-top"><span class="name">Smoke &amp; Velvet</span><span class="dots"></span><span class="price">£17</span></div>
+          <p class="desc">Mezcal, cacao, ancho chilli, smoked morello cherry.</p>
+        </div>
+        <div class="entry">
+          <div class="entry-top"><span class="name">Midnight Fox</span><span class="dots"></span><span class="price">£16</span></div>
+          <p class="desc">Aged rum, cold espresso, vanilla, burnt orange bitters.</p>
+        </div>
+        <div class="entry">
+          <div class="entry-top"><span class="name">Emerald Hour</span><span class="dots"></span><span class="price">£16</span></div>
+          <p class="desc">Absinthe, cucumber, elderflower, garden lime.</p>
+        </div>
+        <div class="entry">
+          <div class="entry-top"><span class="name">The 1926</span><span class="dots"></span><span class="price">£14</span></div>
+          <p class="desc">Rye, cane sugar, aromatic bitters, a coin of orange peel.</p>
+        </div>
+      </div>
+      <p class="menu-note">Off-menu creations poured on request — simply tell the bartender your mood.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== THE ROOM ===== -->
+<section class="section room" id="room">
+  <div class="wrap room-grid reveal">
+    <div class="room-copy">
+      <p class="kicker">The Room</p>
+      <h2 class="section-title left">Lamplight, brass, and a slow-turning night.</h2>
+      <p class="lede">
+        Forty seats. A single chandelier. A piano that starts when the clock forgets the hour.
+        The Gilded Fox is built for lingering — for conversations that outlast the ice and
+        cocktails that never taste rushed.
+      </p>
+      <div class="stats">
+        <div class="stat"><span class="num" data-count="1926">1926</span><span class="lbl">Established</span></div>
+        <div class="stat"><span class="num" data-count="40">0</span><span class="lbl">Velvet Seats</span></div>
+        <div class="stat"><span class="num" data-count="200" data-suffix="+">0</span><span class="lbl">Rare Spirits</span></div>
+        <div class="stat"><span class="num nightly">Nightly</span><span class="lbl">Live Jazz</span></div>
+      </div>
+    </div>
+    <div class="room-art" aria-hidden="true">
+      <div class="deco-arch">
+        <svg viewBox="0 0 120 120" class="emblem lg">
+          <defs>
+            <linearGradient id="gold2" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#F6E5AE"/><stop offset="0.4" stop-color="#DCBD6E"/>
+              <stop offset="0.6" stop-color="#C8A24C"/><stop offset="1" stop-color="#9C7A30"/>
+            </linearGradient>
+          </defs>
+          <circle cx="60" cy="60" r="57" fill="none" stroke="url(#gold2)" stroke-width="1.1"/>
+          <circle cx="60" cy="60" r="51" fill="none" stroke="url(#gold2)" stroke-width="0.5" opacity="0.55"/>
+          <path d="M34 22 L48 46 L60 50 L72 46 L86 22 L78 52 L84 68 L72 86 L60 98 L48 86 L36 68 L42 52 Z" fill="url(#gold2)"/>
+          <path d="M41 30 L49 46 L44 47 Z" fill="#0E0B08"/>
+          <path d="M79 30 L71 46 L76 47 Z" fill="#0E0B08"/>
+          <path d="M45 59 L54 62 L47 65 Z" fill="#0E0B08"/>
+          <path d="M75 59 L66 62 L73 65 Z" fill="#0E0B08"/>
+          <path d="M60 84 L55 77 L65 77 Z" fill="#0E0B08"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RESERVATIONS ===== -->
+<section class="section reservations" id="reservations">
+  <div class="wrap res-grid reveal">
+    <div class="res-copy">
+      <p class="kicker">Reservations</p>
+      <h2 class="section-title left">Find the door.</h2>
+      <div class="rule left" aria-hidden="true"><span class="dia"></span><span class="ln flip"></span></div>
+      <p class="lede">A table is never guaranteed, but always worth the knock. Reserve ahead, or
+        chance a walk-in once the city quiets.</p>
+
+      <ul class="details">
+        <li><span class="dt">Hours</span>
+          <span class="dd">Tue–Thu · 6pm – 1am<br>Fri–Sat · 6pm – 3am<br>Sun · 7pm – midnight<br>Mondays · dark</span></li>
+        <li><span class="dt">Where</span>
+          <span class="dd">12 Marlowe Court<br>Soho, London W1</span></li>
+        <li><span class="dt">The Rule</span>
+          <span class="dd">Knock twice. Ask for the fox.</span></li>
+      </ul>
+    </div>
+
+    <form class="res-form" id="resForm" novalidate>
+      <div class="field">
+        <label for="rname">Name</label>
+        <input id="rname" name="name" type="text" placeholder="Who shall we expect?" required>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="rdate">Date</label>
+          <input id="rdate" name="date" type="date" required>
+        </div>
+        <div class="field">
+          <label for="rtime">Time</label>
+          <select id="rtime" name="time" required>
+            <option value="" disabled selected>Select</option>
+            <option>18:00</option><option>19:00</option><option>20:00</option>
+            <option>21:00</option><option>22:00</option><option>23:00</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="rparty">Party</label>
+        <select id="rparty" name="party" required>
+          <option value="" disabled selected>How many?</option>
+          <option>2 guests</option><option>3 guests</option><option>4 guests</option>
+          <option>5 guests</option><option>6 guests</option><option>7+ guests</option>
+        </select>
+      </div>
+      <button type="submit" class="btn gold full">Request the Table</button>
+      <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      <p class="form-fine">A demo reservation — no details are sent anywhere.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">The Gilded Fox</span>
+      <p class="footer-tag">Craft cocktails behind an unmarked door · Est. 1926</p>
+    </div>
+    <nav class="footer-links">
+      <a href="#parlour">The Parlour</a>
+      <a href="#cocktails">Cocktails</a>
+      <a href="#room">The Room</a>
+      <a href="#reservations">Reservations</a>
+    </nav>
+  </div>
+  <div class="wrap footer-base">
+    <span>Please enjoy responsibly · 21+</span>
+    <span>© 1926–2026 The Gilded Fox</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
