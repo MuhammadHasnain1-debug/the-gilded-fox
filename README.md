@@ -25,23 +25,29 @@ single expressive accent (metallic gold) and film-grain texture, rather than fla
 
 ## Sections
 
-- **Hero** — foiled wordmark over a slow-rotating deco sunburst, with the fox medallion.
-- **The Parlour** — the story, framed by a gold deco rule.
-- **Signature Cocktails** — a framed menu with dotted-leader pricing.
-- **The Room** — copy + animated stats (count-up) beside an art-deco arch.
-- **Reservations** — hours, address, and a working (demo) reservation form.
+- **Hero** — split layout: foiled headline and social proof beside a hand-built SVG coupe cocktail with a glow halo.
+- **Signature Cocktails** — a four-card grid, each with a colour swatch, tasting notes and price.
+- **The House** — a feature band with gold line-icons: hand-shaken, rare spirits, live jazz, the unmarked door.
+- **Experiences** — a three-tier reservation table (Booth · Parlour Table · Keyholder) with the middle plan featured.
+- **From the bar** — a testimonial pull-quote.
+- **The guest list** — a gold newsletter-CTA band with a working (demo) email form.
+- **Footer** — brand, links, and the (fictional) address.
 
 ---
 
 ## Built with
 
 - Semantic HTML, one CSS file, one JS file — no frameworks, no build step, no images.
-- **Responsive** from 375px up; the desktop nav collapses to a slide-in mobile menu.
-- **Motion, done carefully** — reveal-on-scroll, count-up stats, a rotating sunburst, and a
-  hover-lit reservation form. All motion is disabled under `prefers-reduced-motion`.
-- **Robust reveal** — content is never left hidden if a script is slow to load (a fallback
-  reveals everything after a short beat), and the page renders fine with JavaScript disabled.
+- **Responsive** from 375px up; card grids reflow 4 → 2 → 1 and the hero stacks on small screens.
+- **Motion, done carefully** — reveal-on-scroll, hover-lit cards, and a twinkling garnish.
+  All motion is disabled under `prefers-reduced-motion`.
+- **Robust reveal** — the hidden state is gated behind a JS-set class and driven by a manual
+  scroll sweep, so content is never left hidden even if a script or observer misbehaves, and
+  the page renders fine with JavaScript disabled.
 - Google Fonts with full system-serif/sans fallbacks, so the design holds even offline.
+
+It shares the same section anatomy and conventions as the *Ember & Oak* landing page, re-themed
+for a dark, gold, after-dark aesthetic.
 
 ---
 
