@@ -1,75 +1,89 @@
-# The Gilded Fox — Speakeasy Cocktail Parlour
+<div align="center">
 
-A dark, cinematic, image-led landing page for a 1920s speakeasy cocktail bar — deep espresso,
-metallic gold and candlelight. Built as a single page with **HTML, CSS and vanilla JavaScript**
-(no frameworks, no build step), wrapped around four moody, art-directed photographs.
+<a href="https://muhammadhasnain1-debug.github.io/the-gilded-fox/">
+  <img src="screenshots/banner.png" alt="The Gilded Fox — speakeasy cocktail parlour" width="100%">
+</a>
 
-**Live:** https://muhammadhasnain1-debug.github.io/the-gilded-fox/
+# The Gilded Fox
 
----
+**A dark, cinematic landing page for a 1920s speakeasy cocktail parlour.**
+Vanilla&nbsp;HTML · CSS · JavaScript — no frameworks, no build step, wrapped around real photography.
 
-## The look
+<br>
 
-The palette follows the 2026 "clubroom contrast" direction — an inky, warm-black base with a
-single expressive accent (metallic gold), film-grain texture, and real photography.
+[![Live Demo](https://img.shields.io/badge/▶%20%20Live%20Demo-C8A24C?style=for-the-badge&labelColor=1a1305)](https://muhammadhasnain1-debug.github.io/the-gilded-fox/)
 
-| | |
-|---|---|
-| **Background** | `#0E0B08` warm espresso-black + layered glows + SVG grain |
-| **Accent** | metallic gold gradient `#F6E5AE → #C8A24C → #9C7A30` (foiled headings, borders) |
-| **Text** | `#F0E7D6` cream, with muted gold for captions |
-| **Type** | Cinzel (deco display) · Cormorant Garamond (elegant serif) · Jost (UI/body) |
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Dependencies](https://img.shields.io/badge/dependencies-none-success)
+![Responsive](https://img.shields.io/badge/responsive-yes-C8A24C)
 
----
-
-## Sections
-
-- **Preloader** — a gold monogram that fades to reveal the page.
-- **Hero** — full-bleed photograph with a slow Ken-Burns zoom and scroll parallax, foiled shimmering headline.
-- **Marquee** — an infinite gold ticker strip.
-- **The Craft** — a framed pour photo (reveal + hover-zoom) beside feature points and count-up stats.
-- **Signature Cocktails** — two editorial image features (image reveals) plus a menu panel.
-- **The Room** — a full-width parallax photograph behind a testimonial.
-- **Experiences** — a three-tier reservation table with the middle plan featured.
-- **The guest list** — a gold newsletter-CTA band with a working (demo) email form.
-- **Footer** — brand, links, and the (fictional) address.
+</div>
 
 ---
 
-## Built with
+## ✨ Highlights
 
-- Semantic HTML, one CSS file, one JS file — no frameworks, no build step.
-- **Four art-directed photographs**, compressed to ~750 KB total, lazy-loaded below the fold.
-- **Motion, done carefully** — preloader, Ken-Burns hero, clamped scroll parallax, image
-  reveal-wipes, hover-zoom, count-up stats, an infinite marquee, and a gold shimmer on the
-  headline. Every animation is disabled under `prefers-reduced-motion`.
-- **Robust reveal** — the hidden state is gated behind a JS-set class and driven by a manual
-  scroll sweep (with timed fallbacks), so content is never left hidden even if the compositor
-  or an observer misbehaves, and the page renders fine with JavaScript disabled.
-- **Responsive** from 375px up; grids reflow, the hero and editorial rows stack, and the desktop
-  nav collapses to a fullscreen overlay menu.
-- Google Fonts with full system-serif/sans fallbacks, so the design holds even offline.
+- **Cinematic hero** — a full-bleed photograph with a slow Ken-Burns zoom, scroll parallax, and a shimmering gold headline.
+- **Editorial cocktail features** — moody images that reveal with a wipe as you scroll, paired with a framed menu.
+- **A parallax "room"** section behind a testimonial, an infinite gold **marquee**, a gold monogram **preloader**, and **count-up** stats.
+- **The "clubroom contrast" palette** — an inky espresso base, a single metallic-gold accent, and film-grain texture.
+- **Accessible & resilient** — content never stays hidden if a script stalls, works with JavaScript off, and all motion is disabled under `prefers-reduced-motion`.
+- **Fully responsive** — the layout reflows and the desktop nav collapses to a fullscreen overlay menu.
 
 ---
 
-## Images
+## 🖼️ Inside the parlour
 
-The four photographs in `images/` were generated with an AI image model specifically for this
-project and edited/compressed for the web. The Gilded Fox is a **fictional venue** — the imagery
-is illustrative, created as a design portfolio piece.
+<div align="center">
+
+| | | | |
+|:-:|:-:|:-:|:-:|
+| <img src="images/room.jpg" width="210" alt="The room"> | <img src="images/cocktail-star.jpg" width="140" alt="Gilded Sour"> | <img src="images/cocktail-smoke.jpg" width="140" alt="Smoke & Velvet"> | <img src="images/pour.jpg" width="210" alt="The craft"> |
+| **The Room** | **Gilded Sour** | **Smoke & Velvet** | **The Craft** |
+
+</div>
 
 ---
 
-## Run it
+## 🛠️ Built with
 
-Open `index.html` in a browser, or serve the folder:
+- **HTML5** — semantic, single page
+- **CSS** — one hand-written stylesheet: custom properties, grid & flexbox, gold-foil gradient text, Ken-Burns + parallax + reveal keyframes, `prefers-reduced-motion`
+- **Vanilla JavaScript** — reveal-on-scroll, clamped scroll parallax, count-up, nav & mobile menu (no dependencies)
+- **Fonts** — Cinzel · Cormorant Garamond · Jost (Google Fonts, with system fallbacks)
+
+No frameworks. No build tools. Just open the file.
+
+---
+
+## 🚀 Run it locally
 
 ```bash
+git clone https://github.com/MuhammadHasnain1-debug/the-gilded-fox.git
+cd the-gilded-fox
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Then open `http://localhost:8000` — or simply open `index.html` in a browser.
 
 ---
 
-*The Gilded Fox is a fictional venue created as a design portfolio piece. Please enjoy responsibly.*
+## 📌 About this project
+
+A front-end portfolio piece — a fictional venue built to show cinematic layout, motion, and
+clean vanilla code. **The Gilded Fox isn't a real bar.**
+
+**More from my portfolio**
+- 🕯️ [Ember & Oak](https://muhammadhasnain1-debug.github.io/ember-and-oak/) — a 3D, animated candle-brand landing page
+- 📊 [Team Performance Scorecard](https://muhammadhasnain1-debug.github.io/team-performance-scorecard/) — a Google Sheets dashboard
+- 👉 [All my repositories](https://github.com/MuhammadHasnain1-debug?tab=repositories)
+
+---
+
+<div align="center">
+
+Built by **[Muhammad Hasnain](https://github.com/MuhammadHasnain1-debug)** · Imagery created for this project
+
+</div>
